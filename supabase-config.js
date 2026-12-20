@@ -1,3 +1,3 @@
-// Public browser configuration only. Never place a Supabase service_role key here.
-export const SUPABASE_URL = 'YOUR_SUPABASE_PROJECT_URL';
-export const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY';
+// Public browser configuration only. Never place a Supabase service_role or secret key here.
+export const SUPABASE_URL = 'https://lppyvkvgliggabhexxir.supabase.co';
+export const SUPABASE_ANON_KEY = 'sb_publishable_vhsjkY5jONcLZUdFaEvvog_TMywwTQ_';
